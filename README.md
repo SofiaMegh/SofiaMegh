@@ -1,16 +1,24 @@
-## Hi there 👋
+# 🌙 Hey, I’m Meghleena
 
-<!--
-**SofiaMegh/SofiaMegh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> AI Engineer • Storyteller • Dreamer in code.
 
-Here are some ideas to get you started:
+I build things that **Think** and sometimes **Dream**.
+My world lives at the intersection of creativity, logic, and intuition. I love turning abstract ideas into systems that feel alive, that *learn*, *adapt*, and sometimes even *surprise* their creators.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’ve worn many hats — **researcher, builder, storyteller** — and every project I take on carries a little bit of all three. I believe good technology should feel effortless, human, and meaningful.
+
+This profile is home to a few of my favourite creations, pieces of work that challenged me, taught me, and made me fall in love with innovation all over again.
+
+---
+
+### 💫 About Me
+
+* 🎓 Master’s in IT with a specialization in Artificial Intelligence
+* 🧩 Hands-on experience in applied AI & machine learning, User Research & Data Science
+* 🌍 Creating with intent where logic meets imagination, and technology meets art
+
+---
+
+💬 *“Creation, to me, isn’t about perfection, it’s about presence.”*
+
+---
