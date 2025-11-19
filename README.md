@@ -5,7 +5,8 @@
 I build things that **Think** and sometimes **Dream**.
 My world lives at the intersection of creativity, logic, and intuition. I love turning abstract ideas into systems that feel alive, that *learn*, *adapt*, and sometimes even *surprise* their creators.
 
-I’ve worn many hats — **researcher, builder, storyteller** — and every project I take on carries a little bit of all three. I believe good technology should feel effortless, human, and meaningful.
+I’ve worn many hats so far: **researcher, builder, storyteller**. Every project I take on carries a little bit of all three. 
+I believe that good technology should feel effortless, human, and meaningful.
 
 This profile is home to a few of my favourite creations, pieces of work that challenged me, taught me, and made me fall in love with innovation all over again.
 
